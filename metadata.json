@@ -1,0 +1,5 @@
+{
+  "name": "Kalkulator Gadai Emas Syariah",
+  "description": "A web application to estimate the loan value and costs for Sharia-compliant gold pawning, based on gold weight and purity. This provides an approximation for financial planning.",
+  "requestFramePermissions": []
+}
